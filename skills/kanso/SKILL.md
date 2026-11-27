@@ -12,11 +12,16 @@ Called as `/kanso review <path>`, review it against [Review](#review). Called as
 
 ## Writing
 
-- Sentences under 25 words. Define a term once, then use only that term.
-- Images for examples.
-- Every line answers a question a reader has. Cut the rest.
+Priority: correct, then clear, then relevant, then short.
+
+- Documented behavior, parameters and results match the code. Never invent a detail, a result or an unsupported claim.
+- Say what the code does, why it exists and how to use it. Name non-obvious decisions, assumptions and limits. Skip what the code already shows.
+- Sentences under 25 words, one idea each. Active voice; present tense for current behavior.
+- Simplify words without losing technical precision. Define a term once, then use only that term.
+- Every line answers a question a reader has. No generic background or repeated summary.
+- State facts directly, in a neutral tone. No qualifiers, introductory phrases, marketing, emojis or filler: robust, seamless, leverage, comprehensive, utilize, streamline, delve, cutting-edge.
+- Tables, equations, diagrams and code examples only where they make the text clearer. Images for examples.
 - A path or command in backticks.
-- No filler: robust, seamless, leverage, comprehensive, utilize, streamline, delve, cutting-edge.
 
 ## README shape
 
@@ -32,7 +37,7 @@ Only sections that have content, in this order:
 ## Docs layout
 
 - The README is the only entry point. Every other page is linked from it.
-- Parallel parts get one page each, with the same headings in the same order.
+- Parallel parts get one page each, with the same headings in the same order. Within a page, state each fact once.
 - A concept shared by several pages gets its own page; the others link to it.
 
 ## Code comments
